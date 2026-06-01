@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs / runtime files
+*.log
+dev-server.log
+dev-server.err.log
+dev-server.pid
+
+# Test / report output
+test-results/
+playwright-report/
+coverage/
+
+# AI scratch / local notes
+old-prompts/
+debug.md
+log.md
+scratch.md
+notes.md
+context.md
+chat-history.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
